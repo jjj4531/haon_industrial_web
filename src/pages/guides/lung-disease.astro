@@ -1,9 +1,36 @@
-﻿---
+---
 import Layout from '../../layouts/Layout.astro';
+import Faq from '../../components/Faq.astro';
 import { url } from '../../utils/url';
+
+const breadcrumbs = [
+  { name: '전문 분야', path: '/specialty' },
+  { name: "폐질환", path: '/guides/lung-disease' },
+];
+
+const faq = [
+  {
+    q: "퇴직하고 한참 뒤에 진폐증·석면 질환 진단을 받아도 산재 신청이 되나요?",
+    a: "네. 석면 관련 질환과 진폐증은 퇴직 후 수년에서 수십 년 뒤에 발병하는 경우가 많으며, 과거 직업 노출이 확인되면 산재를 신청할 수 있습니다. 소멸시효가 있으므로 진단 후 가능한 빨리 신청하세요.",
+  },
+  {
+    q: "직업성 천식은 어떻게 인정받나요?",
+    a: "작업장에서 노출된 물질을 확인하고 유발검사·특이 IgE 검사 결과, 작업을 피했을 때 증상이 호전되는지 등을 근거로 업무 관련성을 입증합니다.",
+  },
+  {
+    q: "흡연을 했어도 COPD 산재가 가능한가요?",
+    a: "흡연력과 직업적 분진·흄 노출을 구분해 직업 기여도를 입증하는 것이 핵심입니다. 폐기능 검사 결과와 작업환경 측정 기록이 중요한 자료가 됩니다.",
+  },
+];
 ---
 
-<Layout title="폐질환 산재 가이드" description="진폐증, 석면 관련 질환, 직업성 천식 산재 신청 - 하온 노동법률사무소">
+<Layout
+  title="진폐증·석면폐증·직업성 천식 폐질환 산재 - 부산 산재 노무사"
+  description="진폐증, 석면 관련 질환, 직업성 천식, 만성 폐쇄성 폐질환(COPD) 산재 신청 요건과 퇴직 후 발병 시 신청 방법을 부산 산재 전문 노무사가 안내합니다. 폐질환 산재 무료 상담."
+  keywords="진폐증 산재, 석면 산재, 직업성 천식, COPD 산재, 폐질환 산재, 부산 산재 노무사, 산재 상담"
+  breadcrumbs={breadcrumbs}
+  faq={faq}
+>
 
   <section class="bg-navy-900 text-white py-16">
     <div class="max-w-6xl mx-auto px-4">
@@ -14,7 +41,7 @@ import { url } from '../../utils/url';
         <span class="mx-2">/</span>
         <span>폐질환</span>
       </div>
-      <h1 class="text-4xl font-black">폐질환 (진폐증·석면·천식)</h1>
+      <h1 class="text-4xl font-black">폐질환 산재 (진폐증·석면·천식)</h1>
       <p class="mt-3 text-gray-300 max-w-2xl">
         분진, 석면, 화학물질 흡입으로 인한 직업성 폐질환은 장기 잠복 후 발병하는 특성이 있습니다. 지금이라도 늦지 않았습니다.
       </p>
@@ -103,4 +130,5 @@ import { url } from '../../utils/url';
       </div>
     </div>
   </section>
+  <Faq items={faq} title="폐질환 산재 자주 묻는 질문" />
 </Layout>

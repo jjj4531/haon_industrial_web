@@ -1,9 +1,36 @@
-﻿---
+---
 import Layout from '../../layouts/Layout.astro';
+import Faq from '../../components/Faq.astro';
 import { url } from '../../utils/url';
+
+const breadcrumbs = [
+  { name: '전문 분야', path: '/specialty' },
+  { name: "근골격계 질환", path: '/guides/musculoskeletal' },
+];
+
+const faq = [
+  {
+    q: "허리디스크나 회전근개 파열도 산재가 되나요?",
+    a: "중량물 취급, 반복 동작, 불편한 작업 자세 등 업무와 질병 사이의 상당인과관계가 인정되면 산재로 요양급여를 받을 수 있습니다. 요추 추간판 탈출증, 회전근개 파열, 수근관 증후군, 무릎 반월상 연골 손상 등이 대표적입니다.",
+  },
+  {
+    q: "퇴행성 질환이라는 진단을 받았는데도 산재가 가능한가요?",
+    a: "퇴행성 변화가 있더라도 업무로 인해 자연경과 이상으로 악화된 경우 산재로 인정받을 수 있습니다. 작업 자세, 작업 강도, 노출 기간을 구체적으로 입증하는 것이 핵심입니다.",
+  },
+  {
+    q: "근골격계 산재 신청에는 어떤 서류가 필요한가요?",
+    a: "진단서·소견서, MRI·X-ray 영상, 진료 기록, 수술 기록지(해당 시) 같은 의료 자료와 재직증명서·근로계약서, 작업 내용 기술서, 근무 시간 기록, 동료 진술서, 작업환경 측정 결과 같은 업무 자료가 필요합니다.",
+  },
+];
 ---
 
-<Layout title="근골격계 질환 산재 가이드" description="근골격계 질환 산재 신청 방법 - 요추 추간판, 어깨, 손목, 무릎 등 - 하온 노동법률사무소">
+<Layout
+  title="근골격계 질환 산재 신청 방법(허리디스크·어깨·무릎) - 부산 산재 노무사"
+  description="허리디스크, 회전근개 파열, 수근관 증후군, 무릎 반월상 연골 손상, 인공관절 등 근골격계 질환 산재 인정 요건과 준비 서류를 부산 산재 전문 노무사가 안내합니다. 근골격계 산재 무료 상담."
+  keywords="근골격계 산재, 허리디스크 산재, 회전근개 파열 산재, 무릎 산재, 인공관절 산재, 부산 산재 노무사, 산재 상담"
+  breadcrumbs={breadcrumbs}
+  faq={faq}
+>
 
   <section class="bg-navy-900 text-white py-16">
     <div class="max-w-6xl mx-auto px-4">
@@ -14,7 +41,7 @@ import { url } from '../../utils/url';
         <span class="mx-2">/</span>
         <span>근골격계 질환</span>
       </div>
-      <h1 class="text-4xl font-black">근골격계 질환</h1>
+      <h1 class="text-4xl font-black">근골격계 질환 산재</h1>
       <p class="mt-3 text-gray-300 max-w-2xl">
         반복 작업, 무거운 중량물 취급, 불편한 자세로 인한 허리·어깨·손목 질환은 산재로 인정받을 수 있습니다.
       </p>
@@ -133,4 +160,5 @@ import { url } from '../../utils/url';
       </div>
     </div>
   </section>
+  <Faq items={faq} title="근골격계 질환 산재 자주 묻는 질문" />
 </Layout>

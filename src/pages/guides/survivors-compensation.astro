@@ -1,9 +1,36 @@
-﻿---
+---
 import Layout from '../../layouts/Layout.astro';
+import Faq from '../../components/Faq.astro';
 import { url } from '../../utils/url';
+
+const breadcrumbs = [
+  { name: '전문 분야', path: '/specialty' },
+  { name: "유족보상", path: '/guides/survivors-compensation' },
+];
+
+const faq = [
+  {
+    q: "산재 유족보상은 누가 받을 수 있나요?",
+    a: "사망 당시 고인과 생계를 같이하던 유족이 순위에 따라 받습니다. 배우자(사실혼 포함)가 1순위이고, 이어서 자녀, 부모, 손자녀, 조부모, 형제자매 순이며 나이·장애 요건이 있습니다.",
+  },
+  {
+    q: "유족보상연금과 일시금은 어떻게 다른가요?",
+    a: "유족보상연금은 매년 평균임금의 일정 비율(52~67%)을 연금으로 받는 방식이고, 유족보상일시금은 평균임금의 1,300일분을 한 번에 받는 방식입니다. 이와 별도로 장의비(평균임금 120일분, 최고·최저 한도 내)가 지급됩니다.",
+  },
+  {
+    q: "가족이 돌아가신 지 시간이 지났는데 지금도 신청할 수 있나요?",
+    a: "유족보상은 사망일로부터 5년이 소멸시효이므로 5년 안이라면 신청할 수 있습니다. 직업성 질병으로 인한 사망은 퇴직 이후 사망한 경우에도 신청이 가능합니다.",
+  },
+];
 ---
 
-<Layout title="유족보상 산재 가이드" description="산재 사망 시 유족보상 - 유족급여, 장의비, 유족연금 신청 방법 - 하온 노동법률사무소">
+<Layout
+  title="산재 유족보상 유족급여·장의비 신청 - 부산 산재 노무사"
+  description="업무상 사고나 직업병으로 사망한 경우 유족보상연금·일시금, 장의비 지급 기준과 수급권자 순위, 청구 기한(5년)을 부산 산재 전문 노무사가 안내합니다. 유족보상 무료 상담."
+  keywords="유족보상, 유족급여, 유족연금, 장의비, 산재 사망, 과로사 유족, 부산 산재 노무사, 산재 상담"
+  breadcrumbs={breadcrumbs}
+  faq={faq}
+>
 
   <section class="bg-navy-900 text-white py-16">
     <div class="max-w-6xl mx-auto px-4">
@@ -14,7 +41,7 @@ import { url } from '../../utils/url';
         <span class="mx-2">/</span>
         <span>유족보상</span>
       </div>
-      <h1 class="text-4xl font-black">유족보상</h1>
+      <h1 class="text-4xl font-black">산재 유족보상</h1>
       <p class="mt-3 text-gray-300 max-w-2xl">
         사랑하는 가족을 잃으셨나요? 업무 관련 사망이라면 유족보상연금을 받을 수 있습니다. 저희가 함께하겠습니다.
       </p>
@@ -136,4 +163,5 @@ import { url } from '../../utils/url';
       </div>
     </div>
   </section>
+  <Faq items={faq} title="유족보상 산재 자주 묻는 질문" />
 </Layout>

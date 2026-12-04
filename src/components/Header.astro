@@ -1,5 +1,5 @@
 ---
-import { url, base } from '../utils/url';
+import { url, base, normalizePath } from '../utils/url';
 
 const guides = [
   { label: '소음성 난청', href: url('/guides/hearing-loss') },
@@ -11,12 +11,10 @@ const guides = [
   { label: '출퇴근 재해', href: url('/guides/commuting-accident') },
 ];
 
-const pathname = Astro.url.pathname;
-const active = (path: string) => {
-  const full = url(path);
-  return pathname === full || pathname === full + '/';
-};
-const guidesActive = guides.some(g => pathname === g.href || pathname === g.href + '/');
+const pathname = normalizePath(Astro.url.pathname);
+const isCurrent = (href: string) => pathname === normalizePath(href);
+const active = (path: string) => isCurrent(url(path));
+const guidesActive = guides.some(g => isCurrent(g.href));
 ---
 
 <header class="bg-navy-900 text-white shadow-lg sticky top-0 z-50">
@@ -72,7 +70,7 @@ const guidesActive = guides.some(g => pathname === g.href || pathname === g.href
         </a>
 
         <!-- Guides dropdown - HIDDEN -->
-        <!-- <div class="relative" id="guides-menu">
+        {/* <div class="relative" id="guides-menu">
           <button
             id="guides-btn"
             class={`flex items-center gap-1 px-3 py-2 rounded-md text-sm font-medium hover:bg-white/10 transition-colors ${guidesActive ? 'text-gold-400' : 'text-gray-200'}`}
@@ -95,7 +93,7 @@ const guidesActive = guides.some(g => pathname === g.href || pathname === g.href
               </a>
             ))}
           </div>
-        </div> -->
+        </div> */}
 
         <a href={url('/cases')} class={`px-3 py-2 rounded-md text-sm font-medium hover:bg-white/10 transition-colors ${active('/cases') ? 'text-gold-400' : 'text-gray-200'}`}>
           성공사례
@@ -127,7 +125,7 @@ const guidesActive = guides.some(g => pathname === g.href || pathname === g.href
       <a href={url('/company-overview')} class="block px-3 py-2.5 text-sm font-medium text-gray-200 hover:bg-white/10 rounded-md">대표 인사말</a>
       <a href={url('/specialty')} class="block px-3 py-2.5 text-sm font-medium text-gray-200 hover:bg-white/10 rounded-md">전문 분야</a>
       <!-- Mobile Guides - HIDDEN -->
-      <!-- <div>
+      {/* <div>
         <button id="mobile-guides-btn" class="w-full flex items-center justify-between px-3 py-2.5 text-sm font-medium text-gray-200 hover:bg-white/10 rounded-md">
           산재 가이드
           <svg class="w-4 h-4 transition-transform" id="mobile-guides-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -141,7 +139,7 @@ const guidesActive = guides.some(g => pathname === g.href || pathname === g.href
             </a>
           ))}
         </div>
-      </div> -->
+      </div> */}
       <a href={url('/cases')} class="block px-3 py-2.5 text-sm font-medium text-gray-200 hover:bg-white/10 rounded-md">성공사례</a>
       <a href={url('/location')} class="block px-3 py-2.5 text-sm font-medium text-gray-200 hover:bg-white/10 rounded-md">오시는 길</a>
       <a href={url('/consulting')} class="block mx-3 mt-3 py-3 bg-gold-500 text-navy-900 font-bold text-sm rounded-lg text-center">
