@@ -1,6 +1,5 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import Faq from '../../components/Faq.astro';
 import { url } from '../../utils/url';
 
 const breadcrumbs = [
@@ -8,20 +7,6 @@ const breadcrumbs = [
   { name: "심뇌혈관 질환", path: '/guides/cardiovascular' },
 ];
 
-const faq = [
-  {
-    q: "과로로 뇌출혈이나 심근경색이 생기면 산재인가요?",
-    a: "업무상 과로나 극심한 스트레스로 발병하거나 악화되었다면 산재로 인정받을 수 있습니다. 근로복지공단은 발병 전 12주간의 업무 부하를 기준으로 심사하며, 주당 평균 60시간을 넘는 근무나 발병 전 1주 내 급격한 업무 증가가 있었다면 인정 가능성이 높습니다.",
-  },
-  {
-    q: "고혈압·당뇨 같은 지병이 있으면 산재가 안 되나요?",
-    a: "고혈압, 당뇨, 고지혈증 등 기저질환이 있더라도 업무로 인해 자연 경과 이상으로 악화되었다면 산재로 인정받을 수 있습니다.",
-  },
-  {
-    q: "근무 시간은 어떤 자료로 입증하나요?",
-    a: "출퇴근·게이트 기록, 업무용 이메일·메신저 송수신 내역, 업무 일지와 결재 내역, 주말·야간 업무 기록, 동료·상급자 진술서 등을 활용합니다.",
-  },
-];
 ---
 
 <Layout
@@ -29,7 +14,6 @@ const faq = [
   description="과로·스트레스로 인한 뇌출혈, 뇌경색, 급성 심근경색 산재 인정 기준(발병 전 12주 업무 부하)과 근무시간 입증 자료를 부산 산재 전문 노무사가 안내합니다. 기저질환이 있어도 상담해 보세요."
   keywords="뇌출혈 산재, 심근경색 산재, 과로 산재, 뇌심혈관 산재, 과로사 산재, 부산 산재 노무사, 산재 상담"
   breadcrumbs={breadcrumbs}
-  faq={faq}
 >
 
   <section class="bg-navy-900 text-white py-16">
@@ -41,7 +25,7 @@ const faq = [
         <span class="mx-2">/</span>
         <span>심뇌혈관 질환</span>
       </div>
-      <h1 class="text-4xl font-black">심뇌혈관 질환 산재</h1>
+      <h1 class="text-4xl font-black">심뇌혈관 질환</h1>
       <p class="mt-3 text-gray-300 max-w-2xl">
         과로와 스트레스로 인한 뇌졸중, 심근경색도 산재입니다. 발병 전 업무 과부하를 입증하면 보상을 받을 수 있습니다.
       </p>
@@ -158,5 +142,4 @@ const faq = [
       </div>
     </div>
   </section>
-  <Faq items={faq} title="심뇌혈관 질환 산재 자주 묻는 질문" />
 </Layout>

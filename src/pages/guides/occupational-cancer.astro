@@ -1,6 +1,5 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import Faq from '../../components/Faq.astro';
 import { url } from '../../utils/url';
 
 const breadcrumbs = [
@@ -8,20 +7,6 @@ const breadcrumbs = [
   { name: "직업성 암", path: '/guides/occupational-cancer' },
 ];
 
-const faq = [
-  {
-    q: "직업성 암은 어떤 경우에 산재로 인정되나요?",
-    a: "업무 중 국제암연구소(IARC) 1군 발암물질 등에 노출된 이력이 있고, 그 물질과 인과관계가 인정되는 암이라면 산재로 인정받을 수 있습니다. 잠복기가 길어 퇴직 후 발병한 경우에도 과거 업무 이력으로 입증할 수 있습니다.",
-  },
-  {
-    q: "흡연을 했어도 폐암 산재가 가능한가요?",
-    a: "흡연, 음주, 가족력 등 다른 원인이 있더라도 업무 기여도가 인정되면 산재로 인정될 수 있습니다.",
-  },
-  {
-    q: "직업성 암 산재 신청 기한이 있나요?",
-    a: "있습니다. 요양급여는 진단일로부터 3년, 장해급여는 치료 종결 후 5년이 소멸시효이므로 암 진단을 받으면 바로 산재 가능성을 검토하는 것이 좋습니다.",
-  },
-];
 ---
 
 <Layout
@@ -29,7 +14,6 @@ const faq = [
   description="석면·벤젠 등 발암물질 노출로 생긴 폐암, 중피종, 백혈병, 방광암 등 직업성 암의 산재 인정 요건과 소멸시효를 부산 산재 전문 노무사가 안내합니다. 퇴직 후 발병해도 상담하세요."
   keywords="직업성 암, 폐암 산재, 중피종 산재, 백혈병 산재, 석면 폐암, 부산 산재 노무사, 산재 상담"
   breadcrumbs={breadcrumbs}
-  faq={faq}
 >
 
   <section class="bg-navy-900 text-white py-16">
@@ -41,7 +25,7 @@ const faq = [
         <span class="mx-2">/</span>
         <span>직업성 암</span>
       </div>
-      <h1 class="text-4xl font-black">직업성 암 산재</h1>
+      <h1 class="text-4xl font-black">직업성 암</h1>
       <p class="mt-3 text-gray-300 max-w-2xl">
         발암물질 노출로 인한 암은 직업성 암으로 산재 보상을 받을 수 있습니다. 퇴직 후 발병해도 적용됩니다.
       </p>
@@ -144,5 +128,4 @@ const faq = [
       </div>
     </div>
   </section>
-  <Faq items={faq} title="직업성 암 산재 자주 묻는 질문" />
 </Layout>
