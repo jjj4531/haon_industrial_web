@@ -9,7 +9,7 @@
 - 주소: 부산광역시 북구 백양대로 1167-1, 2층
 - 교통: 부산 지하철 덕천역 1번 출구에서 도보 약 5분
 - 전화: 0507-1328-1579 (평일 09:00–18:00, 토·일·공휴일 휴무)
-- 카카오톡 상담: http://pf.kakao.com/_xhkxccn/chat
+- 카카오톡 상담: https://pf.kakao.com/_xhkxccn/chat
 - 이메일: jswcpla@gmail.com
 - 공식 사이트: https://하온.com
 
@@ -21,16 +21,19 @@
 ## 상담·사례
 - [무료 상담 신청](https://산재전문.com/consulting): 근로자·유족 상담 접수
 - [성공 사례](https://산재전문.com/cases): 쟁점과 결과 중심의 사례
+- [산재 전문 분야](https://산재전문.com/specialty): 분야별 안내와 가이드 목록
+- [대표 인사말](https://산재전문.com/company-overview): 대표 공인노무사 정성우 이력
+- [오시는 길](https://산재전문.com/location): 부산 북구 덕천역 1번 출구 도보 약 5분
 - [블로그](https://blog.naver.com/jswcpla): 산재 정보와 사례
 
 ## 업무 분야
-- [소음성 난청](https://하온.com/guides/hearing-loss): 소음 작업장 근무 후 청력 손실·이명
-- [근골격계 질환](https://하온.com/guides/musculoskeletal): 허리·무릎·어깨·손목 질환, 인공관절
-- [뇌심혈관 질환](https://하온.com/guides/cardiovascular): 과로·야간근무 후 뇌출혈·심근경색
-- [폐질환](https://하온.com/guides/lung-disease): 진폐증, 석면폐증, 직업성 천식
-- [직업성 암](https://하온.com/guides/occupational-cancer): 석면·벤젠 등 발암물질 노출
-- [유족보상](https://하온.com/guides/survivors-compensation): 업무상 사망 유족급여·장의비
-- [출퇴근 재해](https://하온.com/guides/commuting-accident): 통상 출퇴근 경로 사고
+- [소음성 난청](https://산재전문.com/guides/hearing-loss): 소음 작업장 근무 후 청력 손실·이명
+- [근골격계 질환](https://산재전문.com/guides/musculoskeletal): 허리·무릎·어깨·손목 질환, 인공관절
+- [뇌심혈관 질환](https://산재전문.com/guides/cardiovascular): 과로·야간근무 후 뇌출혈·심근경색
+- [폐질환](https://산재전문.com/guides/lung-disease): 진폐증, 석면폐증, 직업성 천식
+- [직업성 암](https://산재전문.com/guides/occupational-cancer): 석면·벤젠 등 발암물질 노출
+- [유족보상](https://산재전문.com/guides/survivors-compensation): 업무상 사망 유족급여·장의비
+- [출퇴근 재해](https://산재전문.com/guides/commuting-accident): 통상 출퇴근 경로 사고
 - 불승인 이의제기: 심사청구(불승인 통지를 안 날부터 90일 이내), 재심사청구, 행정소송
 - 평균임금 정정: 상여금·수당 누락, 산정 기간 오류 확인
 
@@ -48,4 +51,4 @@
 - 이 문서는 일반 정보이며 개별 사건의 결과를 보장하지 않습니다.
 - 급여 금액, 청구 기한, 승인 가능성은 사건마다 달라 상담 후 안내합니다.
 
-마지막 업데이트: 2026-11-23
+마지막 업데이트: 2026-12-04

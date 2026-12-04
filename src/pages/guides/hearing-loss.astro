@@ -1,9 +1,20 @@
-﻿---
+---
 import Layout from '../../layouts/Layout.astro';
 import { url } from '../../utils/url';
+
+const breadcrumbs = [
+  { name: '전문 분야', path: '/specialty' },
+  { name: "소음성 난청", path: '/guides/hearing-loss' },
+];
+
 ---
 
-<Layout title="소음성 난청 산재 가이드" description="소음성 난청 산재 신청 방법, 인정 기준, 보상 내용 - 하온 노동법률사무소">
+<Layout
+  title="소음성 난청 산재 인정 기준·신청 방법 - 부산 산재 노무사"
+  description="소음성 난청 산재 인정 기준(85dB 이상 소음 작업 3년 이상), 청력검사, 장해급여 등 보상과 신청 절차를 부산 산재 전문 노무사가 정리했습니다. 조선·제조·건설·광업 소음성 난청 산재 무료 상담."
+  keywords="소음성 난청 산재, 난청 산재 기준, 소음성 난청 장해급여, 청력손실 산재, 부산 산재 노무사, 산재 상담"
+  breadcrumbs={breadcrumbs}
+>
 
   <section class="bg-navy-900 text-white py-16">
     <div class="max-w-6xl mx-auto px-4">

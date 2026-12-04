@@ -1,9 +1,20 @@
-﻿---
+---
 import Layout from '../../layouts/Layout.astro';
 import { url } from '../../utils/url';
+
+const breadcrumbs = [
+  { name: '전문 분야', path: '/specialty' },
+  { name: "심뇌혈관 질환", path: '/guides/cardiovascular' },
+];
+
 ---
 
-<Layout title="심뇌혈관 질환 산재 가이드" description="과로·스트레스로 인한 심뇌혈관 질환 산재 신청 - 뇌경색, 심근경색, 뇌출혈 - 하온 노동법률사무소">
+<Layout
+  title="뇌출혈·심근경색 과로 산재 인정 기준 - 부산 산재 노무사"
+  description="과로·스트레스로 인한 뇌출혈, 뇌경색, 급성 심근경색 산재 인정 기준(발병 전 12주 업무 부하)과 근무시간 입증 자료를 부산 산재 전문 노무사가 안내합니다. 기저질환이 있어도 상담해 보세요."
+  keywords="뇌출혈 산재, 심근경색 산재, 과로 산재, 뇌심혈관 산재, 과로사 산재, 부산 산재 노무사, 산재 상담"
+  breadcrumbs={breadcrumbs}
+>
 
   <section class="bg-navy-900 text-white py-16">
     <div class="max-w-6xl mx-auto px-4">

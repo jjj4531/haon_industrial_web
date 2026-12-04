@@ -1,9 +1,20 @@
-﻿---
+---
 import Layout from '../../layouts/Layout.astro';
 import { url } from '../../utils/url';
+
+const breadcrumbs = [
+  { name: '전문 분야', path: '/specialty' },
+  { name: "출퇴근 재해", path: '/guides/commuting-accident' },
+];
+
 ---
 
-<Layout title="출퇴근 재해 산재 가이드" description="출퇴근 중 사고 산재 신청 - 교통사고, 낙상 등 - 하온 노동법률사무소">
+<Layout
+  title="출퇴근 교통사고 산재 인정 기준·신청 - 부산 산재 노무사"
+  description="2018년부터 통상적인 경로와 방법으로 출퇴근하다 다친 사고도 산재입니다. 자가용·버스·지하철·자전거·도보 출퇴근 사고의 산재 인정 범위와 신청 절차를 부산 산재 전문 노무사가 안내합니다."
+  keywords="출퇴근 재해, 출퇴근 교통사고 산재, 출퇴근 산재, 통근 사고, 부산 산재 노무사, 산재 상담"
+  breadcrumbs={breadcrumbs}
+>
 
   <section class="bg-navy-900 text-white py-16">
     <div class="max-w-6xl mx-auto px-4">

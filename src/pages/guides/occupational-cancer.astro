@@ -1,9 +1,20 @@
-﻿---
+---
 import Layout from '../../layouts/Layout.astro';
 import { url } from '../../utils/url';
+
+const breadcrumbs = [
+  { name: '전문 분야', path: '/specialty' },
+  { name: "직업성 암", path: '/guides/occupational-cancer' },
+];
+
 ---
 
-<Layout title="직업성 암 산재 가이드" description="직업성 암 산재 신청 - 방광암, 폐암, 백혈병, 중피종 - 하온 노동법률사무소">
+<Layout
+  title="직업성 암 산재 인정(폐암·중피종·백혈병) - 부산 산재 노무사"
+  description="석면·벤젠 등 발암물질 노출로 생긴 폐암, 중피종, 백혈병, 방광암 등 직업성 암의 산재 인정 요건과 소멸시효를 부산 산재 전문 노무사가 안내합니다. 퇴직 후 발병해도 상담하세요."
+  keywords="직업성 암, 폐암 산재, 중피종 산재, 백혈병 산재, 석면 폐암, 부산 산재 노무사, 산재 상담"
+  breadcrumbs={breadcrumbs}
+>
 
   <section class="bg-navy-900 text-white py-16">
     <div class="max-w-6xl mx-auto px-4">
